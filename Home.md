@@ -4,16 +4,69 @@ Com edbot, é possível replicar suas apostas para uma lista de clientes e mante
 
 ## Entendendo o sistema
 
-O Edbot é um sistema desenvolvido em javascript responsavel por replicar apostas para uma lista de clientes previamente definida. O sistema consiste em uma comunicação triangular entre bet365, edbot.com.br e o cliente (tipster). O sistema é dividido em **edbot-copy** e **edbot-extension** onde a segunda é responsavel por copiar as tips e o primeiro por mandar para os clientes registrados na plataforma. Cada Tipster tem uma area administrativa onde pode gerenciar seus clientes, uma dashboard simples onde ele pode encontrar:
+O Edbot é um sistema desenvolvido em javascript responsável por replicar apostas para uma lista de clientes previamente definida. O sistema consiste em uma comunicação triangular entre bet365, edbot.com.br e o cliente (tipster). O sistema é dividido em **edbot-copy** e **edbot-extension** onde a segunda é responsável por copiar as tips e o primeiro por mandar para os clientes registrados na plataforma. Cada Tipster tem uma área administrativa onde pode gerenciar seus clientes, uma dashboard simples onde ele pode encontrar:
+
 * lista de clientes
 * lista de apostas
 * profile
 * configurações
 
-você pode cadastrar seus clientes diretamente em https://edbot.com.br/admin/clients e clicando no icone de cadastro.
+você pode cadastrar seus clientes diretamente em https://edbot.com.br/admin/clients e clicando no ícone de cadastro.
 ![icon](https://github.com/edbotBr/edbot/blob/main/assets/ed01.png?raw=true) 
 
-Caso prefira, você tambem pode mandar seu "link de referido" direto para seu cliente se registrar, assim, o cliente ja terá todo acesso necessário para acompanhar as entradas feitas pelo bot. Você pode achar o link de referido em seu perfil. https://edbot.com.br/admin/profile
+Caso prefira, você também pode mandar seu "link de referido" direto para seu cliente se registrar, assim, o cliente já terá todo acesso necessário para acompanhar as entradas feitas pelo bot. Você pode achar o link de referido em seu perfil. https://edbot.com.br/admin/profile
 
 ![ed](https://github.com/edbotBr/edbot/blob/main/assets/ed02.png?raw=true) 
 ![ed2](https://github.com/edbotBr/edbot/blob/main/assets/ed03.png?raw=true)
+
+## Cadastro
+
+Para ter acesso ao sistema, inicialmente é necessário fazer um [cadastro](https://edbot.com.br/register) (entre em contato com um dos administradores através do e-mail edbot@edbot.com.br). Após liberado o seu acesso Tipster (administrativo) você pode acessar sua dashboard e iniciar o registro de seus clientes. (para consultar valores, entre em contato com um dos administradores atras do Telegram ou WhatsApp  +55 31 99499 8070)
+
+## Baixando edbot
+
+Para fazer o download, acesse a pagina de [releases](https://github.com/edbotBr/edbot/releases) onde estão hospedadas as ultimas versões (opte por baixar as versões last). Junto do bot vc tambem encontra a extensão usada no chrome para copiar as entradas feitas pelo tipster.
+
+![ed4](https://github.com/edbotBr/edbot/blob/main/assets/ed04.png?raw=true)
+
+Após feito os downloads, descompacte os arquivos com um extrator [winrar](https://www.win-rar.com/) ou [winzip](https://www.7-zip.org/download.html) ou outro de sua escolha. 
+
+## instalando extensão
+
+Para fazer a instalação da extensão do chrome, siga os passos citados abaixo.
+
+1. Abra o gerenciador de extensões do seu Google Chrome clicando configurações e depois em abrir extensões.
+
+![ed](https://github.com/edbotBr/edbot/blob/main/assets/ed05.png?raw=true)
+
+2. Click em "modo desenvolvedor" no canto superior direito (Aparecerá uma barra de opções)
+
+![ed2](https://github.com/edbotBr/edbot/blob/main/assets/ed06.png?raw=true)
+
+3. Click em "Carregar sem compactação", feito isso, aparecerá a janela de navegação, vá até a pasta onde vc descompactou a extensão do Edbot.
+
+![ed3](https://github.com/edbotBr/edbot/blob/main/assets/ed07.png?raw=true)
+
+4. Feito isso, você verá a extensão carregada no seu navegador.
+
+>- Obs: Verifique se não aparece nem uma mensagem de erro: ``Session_undefined``, caso apareça, feche o navegador e abra-o novamente executando todos os passos acima.
+
+## cadastrando Cliente
+
+Para efetuar o cadastro de seus clientes no sistema (caso você ja tenha uma lista de clientes pré-definida), primeiro deve se logar na plataforma do https://edbot.com.br/login, em seguida, abra a aba "Clientes", feito isso, clique no icone ![register](https://github.com/edbotBr/edbot/blob/main/assets/ed09.jpg?raw=true) Para abrir a janela de registro de clientes. 
+Feito isso, insira os campos necessarios para o registro de seu cliente:
+
+* Nome do usuario (requerido)
+* email (requerido)
+* CPF (Opcional)
+* senha (requerido)
+* Telefone (opcional)
+* Valor da banca (Opcional)¹
+* Usuario Bet365 (opcional)²
+* Senha bet365 (opcional)²
+
+![ed10](https://github.com/edbotBr/edbot/blob/main/assets/ed10.jpg?raw=true)
+
+>- Obs: ¹Caso o valor da banca seja nulo (vazio) o Bot determinara automaticamente o valor das apostas como sendo as mesmas que o tipster inserir. ²Caso o tipster não insira os dados de acesso da bet365, o cliente deve inserir os mesmos ou não será possível operar em sua conta.
+
+
