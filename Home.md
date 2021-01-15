@@ -69,4 +69,36 @@ Feito isso, insira os campos necessarios para o registro de seu cliente:
 
 >- Obs: ¹Caso o valor da banca seja nulo (vazio) o Bot determinara automaticamente o valor das apostas como sendo as mesmas que o tipster inserir. ²Caso o tipster não insira os dados de acesso da bet365, o cliente deve inserir os mesmos ou não será possível operar em sua conta.
 
+## executando e testando
+
+Para fazer a primeira execução de teste, verifique se a extensão está devidamente instalada e o bot baixado na versão mais atual. Feito isso, descompacte o arquivo do bot onde achar mais adequado. 
+ Em seguida, entre no diretório do bot e execute o arquivo app.exe.
+
+![ed11](https://github.com/edbotBr/edbot/blob/main/assets/ed11.jpg?raw=true)
+
+Veja que a janela do sistema é carregada, de inicio, é solicitado um login (email e senha) que são os mesmos usados para se logar na plataforma https://edbot.com.br/login. Insira seus dados de acesso e espera a dashboard ser carregada. 
+
+>- AVISO: caso apareça a mensagem do Windows Defender Firewall pedindo o acesso ao aplicativo em redes publicas ou privadas, é recomendado que marque todas as opções, permitindo q a extensão se comunique com o bot na porta 8001.
+
+![ed12](https://github.com/edbotBr/edbot/blob/main/assets/ed12.jpg?raw=true)
+
+Depois de carregada a dashboard, você verá 3 cards com informações sobre:
+
+- Clientes
+- Apostas enviadas
+- Logs do sistema
+
+Onde o card de logs do sistema apresenta todas as execuções internas, processos e erros que o bot apresenta em seu processo de envio de apostas.
+
+![ed13](https://github.com/edbotBr/edbot/blob/main/assets/ed13.jpg?raw=true)
+
+feito isso, entre no site da bet365&copy; e faça login, e depois, escolha entre os varios mercados e modalidades. Antes de enviar a aposta, execute a extensão pré-instalada anteriormente. (Verifique a conexão no ``log do sistema``). Em seguida, efetue a aposta em um valor entre 0.5 e 500 para ser processado pelo bot.  
+
+>- Obs: Recomendamos que faça uma aposta simples de inicio, assim vc poderá ver o log carregar as execuções para cada um de seus clientes antes de gerar as mensagens de conexão, deixando o sistema mais legível para q seja possível entender o que cada processo significa.
+
+![ed14](https://github.com/edbotBr/edbot/blob/main/assets/ed14.jpg?raw=true)
+
+
+
+
 
