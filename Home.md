@@ -114,16 +114,16 @@ BAIXA: Mensagens relacionadas a interface e conexão com a API grafica entre edb
 
 as mensagens mais comuns são:
 
-- socketConnection: Referente a conexão entre a edbot.com.br e o bot.
-- systemConnection: Conexão de dados mediante a autenticação do tipster com a edbot.com.br.
-- getBetDB: Obtendo informações do banco de dados local (apostas enviadas, dados do tipster, dados de sessão, funções e etc).
-- listClients: Obtendo lista de clientes do Tipster.
-- tipsterProfile: Obtendo dados do tipster. (saldo, email, foto de perfil, numero de clientes, tema de cores e etc).
-- betConnection: Conexão com a bet365&copy;
-- edbotConnection: Conexão com os servidores de dados da EdBot.
-- sendBet: Envio de aposta.
-- cashoutConnection: Conexão com a API bet365&copy; e executando comando de cashout. (close bet)
-- listBets: Atualizando lista de apostas.
+- ``socketConnection``: Referente a conexão entre a edbot.com.br e o bot.
+- ``systemConnection``: Conexão de dados mediante a autenticação do tipster com a edbot.com.br.
+- ``getBetDB``: Obtendo informações do banco de dados local (apostas enviadas, dados do tipster, dados de sessão, funções e etc).
+- ``listClients``: Obtendo lista de clientes do Tipster.
+- ``tipsterProfile``: Obtendo dados do tipster. (saldo, email, foto de perfil, numero de clientes, tema de cores e etc).
+- ``betConnection``: Conexão com a bet365&copy;
+- ``edbotConnection``: Conexão com os servidores de dados da EdBot.
+- ``sendBet``: Envio de aposta.
+- ``cashoutConnection``: Conexão com a API bet365&copy; e executando comando de cashout. (close bet)
+- ``listBets``: Atualizando lista de apostas.
 
 
 
