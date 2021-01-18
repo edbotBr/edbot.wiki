@@ -98,6 +98,36 @@ feito isso, entre no site da bet365&copy; e faça login, e depois, escolha entre
 
 ![ed14](https://github.com/edbotBr/edbot/blob/main/assets/ed14.jpg?raw=true)
 
+>- IMPORTANTE: para uma boa execução do sistema, abra inicialmente o app do edbot, e so depois de carregado, execute a extensão. (verifique se apos abrir a extensão, o console é recarregado)
+
+## entendendo console
+
+Para iniciar o **entendimento do console** é preciso ter em mente que o console executa uma hierarquia de mensagens dividas em:
+- Alta
+- Média
+- Baixa
+
+ALTA: Significa que são mensagens importantes que precisam de extrema atenção (reportar ao desenvolvedor)
+MEDIA: Significa mensagens de Aviso moderadas que não influenciam nos processos críticos como envio e fechamento de apostas, mas podem acarretar em 
+       problemas futuros
+BAIXA: Mensagens relacionadas a interface e conexão com a API grafica entre edbot.com.br e app edbot (não possuem relevância procedural do bot)\
+
+as mensagens mais comuns são:
+
+- socketConnection: Referente a conexão entre a edbot.com.br e o bot.
+- systemConnection: Conexão de dados mediante a autenticação do tipster com a edbot.com.br.
+- getBetDB: Obtendo informações do banco de dados local (apostas enviadas, dados do tipster, dados de sessão, funções e etc).
+- listClients: Obtendo lista de clientes do Tipster.
+- tipsterProfile: Obtendo dados do tipster. (saldo, email, foto de perfil, numero de clientes, tema de cores e etc).
+- betConnection: Conexão com a bet365&copy;
+- edbotConnection: Conexão com os servidores de dados da EdBot.
+- sendBet: Envio de aposta.
+- cashoutConnection: Conexão com a API bet365&copy; e executando comando de cashout. (close bet)
+- listBets: Atualizando lista de apostas.
+
+
+
+
 
 
 
