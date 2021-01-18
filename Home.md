@@ -108,8 +108,10 @@ Para iniciar o **entendimento do console** é preciso ter em mente que o console
 - Baixa
 
 ALTA: Significa que são mensagens importantes que precisam de extrema atenção (reportar ao desenvolvedor)
+
 MEDIA: Significa mensagens de Aviso moderadas que não influenciam nos processos críticos como envio e fechamento de apostas, mas podem acarretar em 
        problemas futuros
+
 BAIXA: Mensagens relacionadas a interface e conexão com a API grafica entre edbot.com.br e app edbot (não possuem relevância procedural do bot)\
 
 as mensagens mais comuns são:
